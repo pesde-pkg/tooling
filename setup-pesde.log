@@ -1,0 +1,9 @@
+// setup-pesde started at 12/18/2026 at 8:29:11 PM
+info:     github: Initalized GitHub client with token: ghs_1***
+info:     actions: Discovered pesde home directory: /home/runner/.pesde
+warn:     toolmanager.resolveVersion: No explicit version requested, defaulting to latest
+info:     toolmanager.findCompatibleAsset: Received 5 assets for pesde@v0.7.6+registry.0.2.4
+debug:    toolmanager.findCompatibleAsset: pesde-0.7.6-linux-aarch64.zip →  asset: Linux-arm64, system: Linux-x64
+info:     toolmanager.findCompatibleAsset: Found matching artifact for Linux-x64: pesde-0.7.6-linux-x86_64.zip
+info:     toolmanager.install: Attempting to download 'pesde-0.7.6-linux-x86_64.zip' (5.32 MB)
+warn:     actions.cache: Cache miss, dispatching future post-run to save cache
