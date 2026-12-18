@@ -19,6 +19,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup mise
+        uses: jdx/mise-action@v5
+
       - name: Setup pesde
         uses: pesde-pkg/setup@v1 
         with:
